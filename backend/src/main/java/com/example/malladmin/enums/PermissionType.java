@@ -1,0 +1,23 @@
+package com.example.malladmin.enums;
+
+public enum PermissionType {
+    DASHBOARD_VIEW,
+    GOODS_VIEW,
+    GOODS_CREATE,
+    GOODS_EDIT,
+    GOODS_DELETE,
+    GOODS_REVIEW,
+    GOODS_PUBLISH,
+    CATEGORY_VIEW,
+    CATEGORY_MANAGE,
+    ORDER_VIEW,
+    ORDER_DETAIL,
+    ORDER_SHIP,
+    BUYER_VIEW,
+    USER_VIEW,
+    USER_MANAGE,
+    SYSTEM_CONFIG_VIEW,
+    SYSTEM_CONFIG_EDIT,
+    LOG_VIEW,
+    FILE_UPLOAD
+}
