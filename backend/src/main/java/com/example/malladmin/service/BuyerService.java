@@ -14,4 +14,6 @@ public interface BuyerService {
     Buyer findById(Long id);
 
     List<BuyerPurchasedGoodsResponse> purchasedGoods(Long buyerId);
+
+    Integer totalOrderCount(Long id) ;
 }

@@ -47,4 +47,17 @@ public class BuyerController {
     public ApiResponse<List<BuyerPurchasedGoodsResponse>> purchasedGoods(@PathVariable Long id) {
         return ApiResponse.success(buyerService.purchasedGoods(id));
     }
+
+//    @GetMapping("/{id}/count")
+//    @RequiresPermission(PermissionType.BUYER_VIEW)
+//    public ApiResponse<Integer>totalOrderCount (@PathVariable Long id) {
+//        return ApiResponse.success(buyerService.totalOrderCount(id));
+//    }
+
+    @GetMapping("/total-order-count")
+    @RequiresPermission(PermissionType.BUYER_VIEW)
+    public ApiResponse<Integer>totalOrderCount (@RequestParam Long id) {
+        return ApiResponse.success(buyerService.totalOrderCount(id));
+    }
+
 }

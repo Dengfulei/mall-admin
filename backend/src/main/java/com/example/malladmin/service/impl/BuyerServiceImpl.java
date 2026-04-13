@@ -69,4 +69,10 @@ public class BuyerServiceImpl implements BuyerService {
         findById(buyerId);
         return orderItemRepository.findPurchasedGoodsByBuyerId(buyerId);
     }
+
+    @Override
+    public Integer totalOrderCount(Long id) {
+        Buyer buyer = findById(id);
+        return buyer.getTotalOrderCount();
+    }
 }

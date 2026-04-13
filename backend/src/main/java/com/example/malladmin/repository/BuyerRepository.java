@@ -8,4 +8,6 @@ import java.util.Optional;
 
 public interface BuyerRepository extends JpaRepository<Buyer, Long>, JpaSpecificationExecutor<Buyer> {
     Optional<Buyer> findByPhone(String phone);
+
+    Integer queryTotalOrderCountById(Long id);
 }
