@@ -167,7 +167,17 @@
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
-| `file` | file | 图片文件，最大 5MB |
+| `file` | file | 单张图片，支持 JPG、JPEG、PNG、WebP、GIF，最大 5 MB |
+
+本地调用示例（`TOKEN` 为登录接口返回的令牌）：
+
+```bash
+curl -X POST 'http://localhost:8080/api/files/upload' \
+  -H "Authorization: Bearer $TOKEN" \
+  -F 'file=@./product.png'
+```
+
+上传成功后，在同一站点用 `GET` 请求 `data.url` 即可读取图片。缺少 `file` 字段时返回 HTTP 400，文件超过大小限制时返回 HTTP 413。
 
 响应：
 
